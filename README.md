@@ -1,1 +1,1 @@
-# -experimental-design
+# experimental-design
